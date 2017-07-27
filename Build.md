@@ -47,6 +47,12 @@ export CXX=c++
 $ make -j4
 ```
 
+checkout dragonegg release_33 branch, then
+
+```
+$ make LLVM_CONFIG=/usr/local/bin/llvm-config
+```
+
 ## gcc-6_3-branch
 
 ### Fedora 25
