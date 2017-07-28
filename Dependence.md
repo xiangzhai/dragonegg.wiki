@@ -22,3 +22,10 @@
 # dnf upgrade --refresh
 # dnf install gcc-plugin-devel llvm-devel ncurses-devel zlib-devel gcc-c++ redhat-rpm-config
 ```
+
+## Ubuntu 14
+
+```
+# apt-get upgrade
+# apt-get install llvm-3.3-dev g++
+``
