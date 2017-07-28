@@ -4,7 +4,7 @@
 
 ```
 # yum check-update
-# yum install gcc-plugin-devel
+# yum install gcc-plugin-devel gcc-c++
 ```
 
 [build llvm-33 by yourself](https://github.com/xiangzhai/dragonegg/wiki/Build#llvm-release_33-branch)
@@ -13,7 +13,7 @@
 
 ```
 # yum check-update
-# yum install gcc-plugin-devel llvm-devel
+# yum install gcc-plugin-devel llvm-devel zlib-devel llvm-static gcc-c++
 ```
 
 ## Fedora 25
