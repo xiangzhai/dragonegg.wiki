@@ -9,6 +9,13 @@
 
 [build llvm-33 by yourself](https://github.com/xiangzhai/dragonegg/wiki/Build#llvm-release_33-branch)
 
+## Fedora 19
+
+```
+# yum check-update
+# yum install gcc-plugin-devel llvm-devel
+```
+
 ## Fedora 25
 
 ```
