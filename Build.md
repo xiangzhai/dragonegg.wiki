@@ -12,8 +12,8 @@ switch to llvm-3.3 source code directory, then
 $ make build
 $ cd build
 $ export CC=gcc
-export CXX=c++
-../configure \
+$ export CXX=c++
+$ ../configure \
   --libdir=/usr/lib64/llvm33 \
   --includedir=/usr/include/llvm33 \
   --disable-polly \
