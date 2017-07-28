@@ -27,5 +27,5 @@
 
 ```
 # apt-get upgrade
-# apt-get install llvm-3.3-dev g++
+# apt-get install gcc-4.8-plugin-dev llvm-3.3-dev g++
 ``
