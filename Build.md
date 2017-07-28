@@ -47,12 +47,24 @@ $ ../configure \
 $ make -j4
 ```
 
-### Fedora 15, 19
-
 checkout dragonegg release_33 branch, then
 
+### Fedora 15
+
 ```
-$ make LLVM_CONFIG=/usr/local/bin/llvm-config
+$ make LLVM_CONFIG=/opt/llvm33/bin/llvm-config
+```
+
+### Fedora 19
+
+```
+$ make
+```
+
+### Ubuntu 14
+
+```
+$ make LLVM_CONFIG=/usr/bin/llvm-config-3.3
 ```
 
 ## gcc-6_3-branch
