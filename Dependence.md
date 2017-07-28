@@ -20,5 +20,5 @@
 
 ```
 # dnf upgrade --refresh
-# dnf install gcc-plugin-devel llvm-devel
+# dnf install gcc-plugin-devel llvm-devel ncurses-devel zlib-devel gcc-c++ redhat-rpm-config
 ```
