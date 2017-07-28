@@ -1,6 +1,6 @@
 # GGC
 
-### Build GCC v4.6
+## Build GCC
 
 ### Fedora 15
 
