@@ -47,6 +47,8 @@ export CXX=c++
 $ make -j4
 ```
 
+### Fedora 15, 19
+
 checkout dragonegg release_33 branch, then
 
 ```
