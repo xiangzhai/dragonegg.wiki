@@ -108,8 +108,8 @@ $ file build/gcc/build/gengtype
 gengtype: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 2.6.32, BuildID[sha1]=262cc4f00a18591daafe7c648eb34bb25c4ad25f, not stripped
 ```
 
-switch to dragonegg directory, then auto-generated [gt-cache-6.3.inc](https://github.com/xiangzhai/dragonegg/blob/gcc-6_3-branch/include/dragonegg/gt-cache-6.3.inc), for example:
+switch to dragonegg directory, then auto-generated [gt-cache-6.4.inc](https://github.com/xiangzhai/dragonegg/blob/gcc-6_3-branch/include/dragonegg/gt-cache-6.4.inc), for example:
 
 ```
-$ make gt-cache.inc GCC_BUILD_DIR=/home/xiangzhai/gcc-6.3.0/build
+$ make gt-cache.inc GCC_BUILD_DIR=/home/xiangzhai/gcc-6.4.0/build
 ```
