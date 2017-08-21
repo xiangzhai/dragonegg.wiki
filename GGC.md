@@ -46,7 +46,7 @@ $ make -j4
 
 ### Fedora 25
 
-switch to gcc-6.3.0 source code directory, then
+switch to gcc-6.4.0 source code directory, then
 
 ```
 $ mkdir build
@@ -56,7 +56,7 @@ $../configure \
     --host=x86_64-redhat-linux-gnu \
     --build=x86_64-redhat-linux-gnu \
     --with-cpu=generic \
-    --prefix=/opt/gcc-6.3 \
+    --prefix=/opt/gcc-6.4 \
     --enable-bootstrap \
     --enable-shared \
     --enable-threads=posix \
