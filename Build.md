@@ -6,7 +6,7 @@
 
 #### llvm release_33 branch
 
-switch to llvm-3.3 source code directory, then
+switch to [llvm-3.3](https://github.com/llvm-mirror/llvm/tree/release_33) source code directory, then
 
 ```
 $ make build
@@ -47,7 +47,7 @@ $ ../configure \
 $ make -j4
 ```
 
-checkout dragonegg release_33 branch, then
+checkout dragonegg [release_33 branch](https://github.com/xiangzhai/dragonegg/tree/release_33), then
 
 ### Fedora 15
 
@@ -67,11 +67,11 @@ $ make
 $ make LLVM_CONFIG=/usr/bin/llvm-config-3.3
 ```
 
-## gcc-6_3-branch
+## master branch
 
 ### Fedora 25
 
-checkout to dragonegg gcc-6_3-branch, then
+checkout to dragonegg [master branch](https://github.com/xiangzhai/dragonegg/tree/master), then
 
 ```
 $ make ENABLE_LLVM_PLUGINS=1
