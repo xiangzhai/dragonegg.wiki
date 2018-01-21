@@ -1,5 +1,7 @@
 # GGC
 
+What is [GGC](https://gcc.gnu.org/wiki/gengtype)? it is not typo :)
+
 ## Build GCC
 
 ### Fedora 15
