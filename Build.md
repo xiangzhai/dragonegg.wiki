@@ -76,3 +76,10 @@ checkout to dragonegg [master branch](https://github.com/xiangzhai/dragonegg/tre
 ```
 $ make ENABLE_LLVM_PLUGINS=1
 ```
+
+### Loongnix 1.0
+
+```
+$ export LDFLAGS="-lpthread -lncurses"
+$ make
+```
